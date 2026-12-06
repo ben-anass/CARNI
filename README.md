@@ -105,9 +105,3 @@ Development priorities include:
 
 **Important:** CARNI is a development prototype, not a certified medical record system. Do not use real patient information in the demo.
 
-## Project Status
-
-**Status:** Prototype — Active Development
-
-CARNI is an evolving project. Features, architecture, and security mechanisms are subject to implementation, testing, and improvement.
-
