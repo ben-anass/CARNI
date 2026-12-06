@@ -28,13 +28,3 @@ The current prototype includes the following interface and workflows:
 
 *Feature implementation and security guarantees are subject to ongoing development and testing.*
 
-## Tech Stack
-
-| Layer      | Technologies            |
-| ---------- | ----------------------- |
-| Frontend   | React, TypeScript, Vite |
-| Styling    | Tailwind CSS            |
-| Backend    | Rust, Axum              |
-| Database   | SQLite                  |
-| QR Sharing | QR Code integration     |
-
