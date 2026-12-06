@@ -38,32 +38,3 @@ The current prototype includes the following interface and workflows:
 | Database   | SQLite                  |
 | QR Sharing | QR Code integration     |
 
-## Project Structure
-
-```text
-CARNI/
-├── backend/
-│   ├── src/
-│   │   ├── handlers/
-│   │   ├── models/
-│   │   ├── routes/
-│   │   └── services/
-│   ├── Cargo.toml
-│   └── Cargo.lock
-│
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   ├── data/
-│   │   ├── services/
-│   │   └── types/
-│   ├── package.json
-│   └── index.html
-│
-├── docs/
-│   ├── ARCHITECTURE.md
-│   └── RUN_GUIDE.md
-│
-└── README.md
-```
-
