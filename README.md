@@ -67,18 +67,3 @@ CARNI/
 └── README.md
 ```
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js and npm
-- Rust and Cargo
-
-### Frontend
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
