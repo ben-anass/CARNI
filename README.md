@@ -14,17 +14,3 @@ The project explores a patient-controlled approach to digital health records, al
 
 Our vision is simple: make health information more accessible, organized, and controlled by the patient.
 
-## Core Features
-
-The current prototype includes the following interface and workflows:
-
-- **Health Dashboard** — A centralized overview of health information.
-- **Medical Journal** — Organize health events and personal medical history.
-- **Medical Vault** — Interface for managing medical documents.
-- **Secure Sharing Workflow** — Generate and manage access-sharing sessions.
-- **Doctor Portal** — A dedicated interface for viewing shared information.
-- **Audit Log** — Review recorded activities.
-- **Emergency Information** — A dedicated space for important health information.
-
-*Feature implementation and security guarantees are subject to ongoing development and testing.*
-
