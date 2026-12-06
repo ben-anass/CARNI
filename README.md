@@ -82,17 +82,3 @@ npm install
 npm run dev
 ```
 
-### Backend
-
-```bash
-cd backend
-cargo run
-```
-
-For additional configuration and execution details, see [`docs/RUN_GUIDE.md`](docs/RUN_GUIDE.md).
-
-## Privacy & Security
-
-CARNI is being developed with a privacy-first mindset.
-
-Development priorities include:
