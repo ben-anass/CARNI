@@ -96,12 +96,3 @@ For additional configuration and execution details, see [`docs/RUN_GUIDE.md`](do
 CARNI is being developed with a privacy-first mindset.
 
 Development priorities include:
-
-- Patient-controlled information sharing.
-- Permission-based access.
-- Sharing session expiration and revocation.
-- Activity traceability.
-- Avoiding unnecessary exposure of sensitive information.
-
-**Important:** CARNI is a development prototype, not a certified medical record system. Do not use real patient information in the demo.
-
