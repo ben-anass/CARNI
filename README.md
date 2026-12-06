@@ -120,10 +120,3 @@ Contributions, suggestions, and feedback are welcome.
 3. Make your changes.
 4. Submit a Pull Request.
 
-## License
-
-A license has not yet been specified. All rights are reserved unless a license is added to this repository.
-
----
-
-\<p align="center">   \<strong>CARNI\</strong>\<br>   Your Health. Your Memory. Your Control. \</p>
