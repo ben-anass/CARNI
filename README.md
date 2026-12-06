@@ -111,12 +111,3 @@ Development priorities include:
 
 CARNI is an evolving project. Features, architecture, and security mechanisms are subject to implementation, testing, and improvement.
 
-## Contributing
-
-Contributions, suggestions, and feedback are welcome.
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make your changes.
-4. Submit a Pull Request.
-
