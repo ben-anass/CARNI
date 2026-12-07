@@ -95,7 +95,3 @@ For additional configuration and execution details, see [`docs/RUN_GUIDE.md`](do
 
 ## Privacy & Security
 
-CARNI is being developed with a privacy-first mindset.
-
-Development priorities include:
-
