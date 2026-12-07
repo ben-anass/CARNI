@@ -99,9 +99,3 @@ CARNI is being developed with a privacy-first mindset.
 
 Development priorities include:
 
-- Patient-controlled information sharing.
-- Permission-based access.
-- Sharing session expiration and revocation.
-- Activity traceability.
-- Avoiding unnecessary exposure of sensitive information.
-
