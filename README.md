@@ -105,5 +105,3 @@ Development priorities include:
 - Activity traceability.
 - Avoiding unnecessary exposure of sensitive information.
 
-**Important:** CARNI is a development prototype, not a certified medical record system. Do not use real patient information in the demo.
-
