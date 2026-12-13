@@ -93,5 +93,3 @@ cargo run
 
 For additional configuration and execution details, see [`docs/RUN_GUIDE.md`](docs/RUN_GUIDE.md).
 
-## Privacy & Security
-
