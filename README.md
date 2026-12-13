@@ -76,7 +76,3 @@ CARNI/
 
 ### Frontend
 
-```bash
-cd frontend
-npm install
-
