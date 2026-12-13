@@ -84,10 +84,6 @@ npm run dev
 
 ### Backend
 
-```bash
-cd backend
-cargo run
-```
 
 
 
