@@ -74,5 +74,4 @@ CARNI/
 - Node.js and npm
 - Rust and Cargo
 
-### Frontend
 
