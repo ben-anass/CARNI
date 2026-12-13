@@ -71,7 +71,3 @@ CARNI/
 
 ### Prerequisites
 
-- Node.js and npm
-- Rust and Cargo
-
-
