@@ -71,3 +71,28 @@ CARNI/
 
 ### Prerequisites
 
+- Node.js and npm
+- Rust and Cargo
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+### Backend
+
+```bash
+cd backend
+cargo run
+```
+
+
+
+For additional configuration and execution details, see [`docs/RUN_GUIDE.md`](docs/RUN_GUIDE.md).
+
+## Privacy & Security
+
+
